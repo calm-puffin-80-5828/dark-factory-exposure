@@ -1,0 +1,94 @@
+{
+  "_provenance": "Export reconstructed 2026-12-22 from the team's rehearsal report (rehearsal/REHEARSAL-REPORT.md, run 2026-12-08/09). The original BAND console room export was not retained; entries below are the handoff-ledger records exactly as logged in that report. No messages were invented.",
+  "room_id": "cb208f15-cdac-48f9-ac4a-d9a9ac662d31",
+  "platform": "BAND Desktop",
+  "seats": [
+    "planner",
+    "implementer",
+    "reviewer",
+    "integrator"
+  ],
+  "run_window_utc": "2026-12-08T14:15Z/2026-12-09T17:16Z",
+  "task": "Rehearsal: add DELETE /items/{id} to a skeleton service, acceptance tests test_delete_item + test_delete_missing_404",
+  "ledger": [
+    {
+      "seq": 1,
+      "transfer": "plan_ready",
+      "actor": "planner",
+      "outcome": "unknown"
+    },
+    {
+      "seq": 2,
+      "transfer": "transfer_to_implementer",
+      "actor": "planner",
+      "outcome": "accepted"
+    },
+    {
+      "seq": 3,
+      "transfer": "implementation_ready",
+      "actor": "implementer",
+      "outcome": "unknown"
+    },
+    {
+      "seq": 4,
+      "transfer": "transfer_to_reviewer",
+      "actor": "implementer",
+      "outcome": "accepted"
+    },
+    {
+      "seq": 5,
+      "transfer": "transfer_to_integrator",
+      "actor": "reviewer",
+      "outcome": "schema_rejected",
+      "note": "verdict='approved', enum requires 'pass'"
+    },
+    {
+      "seq": 6,
+      "transfer": "release_ready",
+      "actor": "reviewer",
+      "outcome": "unknown"
+    },
+    {
+      "seq": 7,
+      "transfer": "transfer_to_integrator",
+      "actor": "reviewer",
+      "outcome": "accepted"
+    },
+    {
+      "seq": 8,
+      "transfer": "review_approved",
+      "actor": "integrator",
+      "outcome": "unknown"
+    },
+    {
+      "seq": 9,
+      "transfer": "transfer_to_done",
+      "actor": "integrator",
+      "outcome": "accepted"
+    },
+    {
+      "seq": 10,
+      "transfer": "transfer_to_integrator",
+      "actor": "reviewer",
+      "outcome": "terminal",
+      "note": "run already done; guard correctly refused"
+    },
+    {
+      "seq": 11,
+      "transfer": "finalize",
+      "actor": "integrator",
+      "outcome": "accepted"
+    }
+  ],
+  "metrics": {
+    "ledger_entries": 11,
+    "accepted": 5,
+    "schema_rejected": 1,
+    "unknown_name_rejected": 4,
+    "terminal_rejected": 1,
+    "schema_first_pass_by_direction": "3/4 = 75%",
+    "tests": "2/2 green",
+    "rework_count": 0,
+    "final_holder": "done"
+  }
+}
