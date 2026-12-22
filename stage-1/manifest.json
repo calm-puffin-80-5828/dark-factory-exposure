@@ -1,0 +1,7 @@
+{
+  "service": "exposure-stage-1",
+  "runtime": "python3.12-stdlib-only",
+  "network": "none",
+  "entrypoint": "service/app.py",
+  "port_env": "PORT>SERVICE_PORT>18765"
+}
