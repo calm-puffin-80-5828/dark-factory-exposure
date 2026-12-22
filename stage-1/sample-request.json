@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "machines": [
+    {
+      "id": "web-1",
+      "internet_facing": true,
+      "criticality": "high",
+      "software": [
+        {
+          "name": "openssl",
+          "version": "3.0.1"
+        }
+      ]
+    }
+  ],
+  "advisories": [
+    {
+      "id": "CVE-2026-0001",
+      "package": "openssl",
+      "severity": "critical",
+      "cvss": 9.8,
+      "fixed_version": "3.0.2",
+      "published": "2026-12-20",
+      "exploit_known": true
+    }
+  ]
+}
