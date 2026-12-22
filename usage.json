@@ -1,0 +1,12 @@
+{
+  "_provenance": "Token/call totals from rehearsal report section 3 (opencode sessions, free gateways, $0). Per-seat split was not retained; totals only, nothing estimated.",
+  "run": "2026-12-08/09 BAND rehearsal, 4 seats",
+  "input_tokens": 1440528,
+  "output_tokens": 8749,
+  "reasoning_tokens": 28456,
+  "tool_calls": 145,
+  "cost_usd": 0,
+  "peak_rss_per_seat_mb": "425-439",
+  "peak_rss_total_gb": 1.73,
+  "note": "Input volume was inflated by retries and large-context resends; see FACTORY.md for the routing discipline adopted afterwards."
+}
